@@ -1,0 +1,161 @@
+:root {
+  color-scheme: dark;
+  font-family: "Segoe UI", sans-serif;
+  background: #0d0f14;
+  color: #f5f5f5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #1d2230, #0d0f14 60%);
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 32px 20px 60px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.panel {
+  background: #151924;
+  border: 1px solid #2a3042;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+}
+
+.panel__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0 0 12px;
+}
+
+.subtitle {
+  margin: 0 0 24px;
+  color: #b1b6c7;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 16px;
+  color: #c8ccdb;
+}
+
+input,
+select {
+  background: #0f131d;
+  border: 1px solid #2d3448;
+  color: #f0f3ff;
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.btn {
+  border: 1px solid transparent;
+  border-radius: 8px;
+  padding: 10px 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+  text-decoration: none;
+  text-align: center;
+}
+
+.btn.primary {
+  background: #ffb703;
+  color: #1c1b10;
+}
+
+.btn.primary:hover {
+  background: #ffd166;
+}
+
+.btn.ghost {
+  background: transparent;
+  border-color: #3b435c;
+  color: #c8ccdb;
+}
+
+.btn.ghost:hover {
+  border-color: #6c7a9e;
+  color: #ffffff;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.hint {
+  color: #7f879b;
+  font-size: 14px;
+}
+
+.log {
+  background: #0b0e16;
+  border-radius: 8px;
+  padding: 16px;
+  min-height: 120px;
+  white-space: pre-wrap;
+  border: 1px solid #2d3448;
+}
+
+.result {
+  font-size: 18px;
+  font-weight: 600;
+  padding: 12px 0;
+}
+
+.team {
+  border: 1px solid #2d3448;
+  border-radius: 10px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.team h3 {
+  margin-bottom: 8px;
+}
+
+.player-list {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.player-list th,
+.player-list td {
+  border-bottom: 1px solid #2d3448;
+  padding: 6px 4px;
+  text-align: left;
+}
+
+.player-list th {
+  color: #9aa3b8;
+  font-weight: 600;
+}
